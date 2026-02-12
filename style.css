@@ -1,12 +1,28 @@
 :root {
   --clr-blue-shadow: rgb(100, 200, 255);
+  --clr-grey: rgb(190, 190, 190);
   --clr-text-bg: rgba(100, 150, 255, 0.6);
-  --clr-pop-up: rgba(220, 175, 175, 0.8);
-  --clr-pop-up-border: rgba(255, 50, 50, 0.4);
 }
 
 * {
   margin: 0;
+}
+
+.hidden {
+  display: none;
+}
+
+.link-information {
+  padding: 25px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: white;
+  text-align: center;
+  margin: 50px auto;
+}
+
+.link-information-radio:checked + .link-information {
+  display: block;
 }
 
 body {
@@ -18,7 +34,7 @@ body {
   margin: auto;
   height: 100vh;
   display: grid;
-  grid-template-columns: min-content minmax(auto, 1000px);
+  grid-template-columns: min-content minmax(auto, 1200px);
   grid-template-rows: 2fr 9fr min-content;
   box-shadow:
     10px 0 30px 5px var(--clr-blue-shadow),
@@ -26,6 +42,7 @@ body {
 }
 
 header {
+  background-color: red;
   grid-column: 2 / 3;
   grid-row: 1 / 2;
 }
@@ -34,13 +51,12 @@ menu {
   grid-column: 1 / 2;
   grid-row: 1 / 3;
   padding: 0;
-  background-color: green;
+  background-color: rgb(100, 200, 255);
 }
 
 menu ul,
 menu li {
   list-style-type: none;
-  
 }
 
 menu ul {
@@ -52,49 +68,69 @@ menu li {
   text-decoration: underline;
   color: blue;
   cursor: pointer;
+  margin: 10px 0;
 }
 
 article {
   grid-column: 2 / 3;
   grid-row: 2 / 3;
+  display: grid;
+  grid-template-columns: auto 230px;
   overflow: auto;
-  display: grid;
-  grid-template-columns: 1fr 250px;
 }
 
-.project-container {
+.project-container,
+.community-container {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: center;
+}
+
+.community-container {
+  grid-column: 2 / 3;
+}
+
+h2 {
+  margin: 10px 0;
+}
+
+.project-category {
   display: grid;
-  grid-template-columns: repeat(auto-fit, 210px);
+  grid-template-columns: repeat(auto-fit, 206px);
   grid-auto-rows: 280px;
-  padding: 30px;
-  gap: 30px;
+  padding: 25px;
+  gap: 25px;
 }
 
-.project {
-  padding: 15px 0;
-  border-radius: 10px;;
+.project,
+.community {
+  border: 2px solid var(--clr-blue-shadow);
   position: relative;
+  border-radius: 10px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
+  overflow: hidden;
 }
 
 .project > img {
   position: absolute;
-  border-radius: 10px;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
 }
 
-.project:hover {
+.project:hover,
+.community:hover {
   box-shadow:
     -5px -5px 15px var(--clr-blue-shadow),
     5px -5px 15px var(--clr-blue-shadow),
     5px 5px 15px var(--clr-blue-shadow),
     -5px 5px 15px var(--clr-blue-shadow);
+  border: 2px solid var(--clr-grey);
 }
 
 .project:hover > img {
@@ -103,7 +139,7 @@ article {
 
 .title,
 .project > p {
-  padding: 10px 0;
+  padding: 10px;
   width: 100%;
   font-size: 1.5rem;
   color: white;
@@ -111,34 +147,23 @@ article {
   background-color: var(--clr-text-bg);
 }
 
-.pop-up {
-  display: none;
-  position: absolute;
-  top: -1rem;
+.title {
+  text-decoration: underline;
+}
+
+.project-description {
+  background-color: white;
   color: black;
   font-size: 1rem;
-  background-color: var(--clr-pop-up);
-  border: 4px solid var(--clr-pop-up-border);
-  border-radius: 15px;
+  font-weight: 600;
 }
 
-.title {
-  position: relative;
-  text-decoration: underline;
-  cursor: pointer;
-}
-
-.title:hover > .pop-up {
-  display: block;
-  
-  
-}
-
-.community-container {
-  background-color: blue;
+.social-container {
   display: grid;
+  grid-template-columns: 210px;
   grid-auto-rows: 400px;
-  padding: 30px;
+  padding-top: 25px;
+  padding-right: 25px;
   gap: 30px;
 }
 
