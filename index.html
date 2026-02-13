@@ -12,98 +12,221 @@
         <menu>
           <!-- <img src="" alt="The logo for this page"> -->
            
-          <label for="link-information">
-            <ul>
-              <li>Home</li>
-              <li>Profile</li>
-              <li>Messages</li>
-              <li>History</li>
-              <li>Task</li>
-              <li>Communities</li>
-            </ul>
-            <ul>
-              <li>Settings</li>
-              <li>Support</li>
-              <li>Privacy</li>
-            </ul>
+          <label for="link-information" class="navigation-container">
+            <div class="navigation">
+              <div class="links"><img class="icon" src="./images/icons/home.svg" alt="Icon of a house">Home</div>
+              <div class="links"><img src="./images/icons/profile.svg" alt="" class="icon">Profile</div>
+              <div class="links"><img src="./images/icons/messages.svg" alt="" class="icon">Messages</div>
+              <div class="links"><img src="./images/icons/history.svg" alt="" class="icon">History</div>
+              <div class="links"><img src="./images/icons/tasks.svg" alt="" class="icon">Task</div>
+              <div class="links"><img src="./images/icons/communities.svg" alt="" class="icon">Communities</div>
+            </div>
+            <div class="utilities">
+              <div class="links"><img src="./images/icons/settings.svg" alt="" class="icon">Settings</div>
+              <div class="links"><img src="./images/icons/support.svg" alt="" class="icon">Support</div>
+              <div class="links"><img src="./images/icons/privacy.svg" alt="" class="icon">Privacy</div>
+            </div>
           </label>
           <input type="radio" name="link-information" id="link-information" class="link-information-radio hidden">
-          <div class="link-information hidden">
-            None of these links work, this is purely for display purpose only as this project is a demonstration of utilising grid layout.
-          </div>
+
+          <div class="link-information hidden">None of these links work, this is purely for display purpose only as this project is a demonstration of utilising grid layout.</div>
         </menu>
 
         <header>
-          
+          <div class="header-upper">
+            <div class="search-container">
+              <label for="search"><img src="./images/icons/search.svg" alt="Magnifying glass as a serch icon" class="icon"></label>
+              <input type="search" name="search" id="search" placeholder="Fake search input">
+            </div>
+            <div class="identification">
+              <img src="./images/icons/bell.svg" alt="Bell as the notification icon" class="icon">
+              <img src="./images/profile1.png" alt="User profile picture" class="avatar">
+              <span class="username">Jelly Bean</span>
+            </div>
+          </div>
+
+          <div class="header-lower">
+            <div class="user-info">
+              <img src="./images/profile1.png" alt="User profile picture" class="avatar">
+              <span class="greeting">Hi there,</span>
+              <span class="handler">Jelly Bean (@jelly)</span>
+            </div>
+            <div class="post-buttons">
+              <div class="new button">New</div>
+              <div class="upload button">Upload</div>
+              <div class="share button">Share</div>
+            </div>
+          </div>
         </header>
 
         <article>
-          <div class="project-container">
+          <div class="projects-container">
+
             <h2>Foundation projects</h2>
             <div class="project-category">
-              <div class="project">
-                <span class="title">Recipes Project</span>
-                <div class="project-description">An introduction to coding and programming. This project utilised only HTML.</div>
-                <img src="./images/odin-recipes.png" alt="Image of the recipe book project page">
-                <p><a href="https://cryosonic.github.io/odin-recipes/index.html" target="_blank" rel="noopener noreferrer">Visit the project</a></p>
-                <p><a href="http://" target="_blank" rel="noopener noreferrer">Visit the GitHub repo</a></p>
+
+              <div class="project-wrapper">
+                <div class="project">
+                  <span class="title">Recipes Project</span>
+                  <div class="project-description">An introduction to coding and programming. This project utilised only HTML.</div>
+                  <img src="./images/odin-recipes.png" alt="Image of the recipe book project page">
+                  <p><a href="https://cryosonic.github.io/odin-recipes/index.html" target="_blank" rel="noopener noreferrer">Visit the project</a></p>
+                  <p><a href="http://" target="_blank" rel="noopener noreferrer">Visit the GitHub repo</a></p>
+                </div>
+                <div class="like-and-share">
+                  <img src="./images/icons/like.svg">
+                  <img src="./images/icons/follow.svg">
+                  <img src="./images/icons/share.svg">
+                </div>
               </div>
-              <div class="project">
-                <span class="title">Landing Page</span>
-                <div class="project-description">An introduction to CSS. This project provided a desired target design, which I followed. There is heavy use of flexboxes.</div>
-                <img src="./images/odin-landing-page.png" alt="Image of the landing page project">
-                <p><a href="https://cryosonic.github.io/odin-landing-page/" target="_blank" rel="noopener noreferrer">Visit the project</a></p>
-                <p><a href="https://github.com/Cryosonic/odin-landing-page" target="_blank" rel="noopener noreferrer">Visit the GitHub repo</a></p>
+
+              <div class="project-wrapper">
+                <div class="project">
+                  <span class="title">Landing Page</span>
+                  <div class="project-description">An introduction to CSS. This project provided a desired target design, which I followed. There is heavy use of flexboxes.</div>
+                  <img src="./images/odin-landing-page.png" alt="Image of the landing page project">
+                  <p><a href="https://cryosonic.github.io/odin-landing-page/" target="_blank" rel="noopener noreferrer">Visit the project</a></p>
+                  <p><a href="https://github.com/Cryosonic/odin-landing-page" target="_blank" rel="noopener noreferrer">Visit the GitHub repo</a></p>
+                </div>
+                <div class="like-and-share">
+                  <img src="./images/icons/like.svg">
+                  <img src="./images/icons/follow.svg">
+                  <img src="./images/icons/share.svg">
+                </div>
               </div>
-              <div class="project">
-                <span class="title">Rock Paper Scissiors</span>
-                <div class="project-description">An introduction to Javascript. This project relied less on HTML and CSS.</div>
-                <img src="./images/odin-rock-paper-scissors.png" alt="Image of the Rock Paper Scissors project">
-                <p><a href="https://cryosonic.github.io/odin-rock-paper-scissors/" target="_blank" rel="noopener noreferrer">Visit the project</a></p>
-                <p><a href="https://github.com/Cryosonic/odin-rock-paper-scissors" target="_blank" rel="noopener noreferrer">Visit the GitHub repo</a></p>
+
+              <div class="project-wrapper">
+                <div class="project">
+                  <span class="title">Rock Paper Scissiors</span>
+                  <div class="project-description">An introduction to Javascript. This project relied less on HTML and CSS.</div>
+                  <img src="./images/odin-rock-paper-scissors.png" alt="Image of the Rock Paper Scissors project">
+                  <p><a href="https://cryosonic.github.io/odin-rock-paper-scissors/" target="_blank" rel="noopener noreferrer">Visit the project</a></p>
+                  <p><a href="https://github.com/Cryosonic/odin-rock-paper-scissors" target="_blank" rel="noopener noreferrer">Visit the GitHub repo</a></p>
+                </div>
+                <div class="like-and-share">
+                  <img src="./images/icons/like.svg">
+                  <img src="./images/icons/follow.svg">
+                  <img src="./images/icons/share.svg">
+                </div>
               </div>
-              <div class="project">
-                <span class="title">Etch-a-sketch</span>
-                <div class="project-description">An introduction to DOM manipulation. Utilising HTML, CSS and Javascript to develop a canvas which could be drawn on.</div>
-                <img src="./images/odin-etch-a-sketch.png" alt="Image of the Etch-a-sketch project page">
-                <p><a href="https://cryosonic.github.io/odin-etch-a-sketch/" target="_blank" rel="noopener noreferrer">Visit the project</a></p>
-                <p><a href="https://github.com/Cryosonic/odin-etch-a-sketch" target="_blank" rel="noopener noreferrer">Visit the GitHub repo</a></p>
+
+              <div class="project-wrapper">
+                <div class="project">
+                  <span class="title">Etch-a-sketch</span>
+                  <div class="project-description">An introduction to DOM manipulation. Utilising HTML, CSS and Javascript to develop a canvas which could be drawn on.</div>
+                  <img src="./images/odin-etch-a-sketch.png" alt="Image of the Etch-a-sketch project page">
+                  <p><a href="https://cryosonic.github.io/odin-etch-a-sketch/" target="_blank" rel="noopener noreferrer">Visit the project</a></p>
+                  <p><a href="https://github.com/Cryosonic/odin-etch-a-sketch" target="_blank" rel="noopener noreferrer">Visit the GitHub repo</a></p>
+                </div>
+                <div class="like-and-share">
+                  <img src="./images/icons/like.svg">
+                  <img src="./images/icons/follow.svg">
+                  <img src="./images/icons/share.svg">
+                </div>
               </div>
-              <div class="project">
-                <span class="title">Calculator</span>
-                <div class="project-description">Intermediate Javascript based project. Combining all the lessons learnt previously to design a functioning calculator.</div>
-                <img src="./images/odin-calculator.png" alt="Image of the Caclualtor project page">
-                <p><a href="https://cryosonic.github.io/odin-calculator/" target="_blank" rel="noopener noreferrer">Visit the project</a></p>
-                <p><a href="https://github.com/Cryosonic/odin-calculator" target="_blank" rel="noopener noreferrer">Visit the GitHub repo</a></p>
+
+              <div class="project-wrapper">
+                <div class="project">
+                  <span class="title">Calculator</span>
+                  <div class="project-description">Intermediate Javascript based project. Combining all the lessons learnt previously to design a functioning calculator.</div>
+                  <img src="./images/odin-calculator.png" alt="Image of the Caclualtor project page">
+                  <p><a href="https://cryosonic.github.io/odin-calculator/" target="_blank" rel="noopener noreferrer">Visit the project</a></p>
+                  <p><a href="https://github.com/Cryosonic/odin-calculator" target="_blank" rel="noopener noreferrer">Visit the GitHub repo</a></p>
+                </div>
+                <div class="like-and-share">
+                  <img src="./images/icons/like.svg">
+                  <img src="./images/icons/follow.svg">
+                  <img src="./images/icons/share.svg">
+                </div>
               </div>
+
             </div>
+
             <h2>Intermediate Projects</h2>
             <div class="project-category">
-              <div class="project">
-                <span class="title">Sign-up form</span>
-                <div class="project-description">An introduction to input fields. This introduction is essentially the foundation of front-end web development, where users will provide data for a reply from a server.</div>
-                <img src="./images/odin-sign-up-form.png" alt="Image of the Sign-up form page">
-                <p><a href="https://cryosonic.github.io/odin-form/" target="_blank" rel="noopener noreferrer">Visit the project</a></p>
-                <p><a href="https://github.com/Cryosonic/odin-form" target="_blank" rel="noopener noreferrer">Visit the GitHub repo</a></p>
+              <div class="project-wrapper">
+                <div class="project">
+                  <span class="title">Sign-up form</span>
+                  <div class="project-description">An introduction to input fields. This introduction is essentially the foundation of front-end web development, where users will provide data for a reply from a server.</div>
+                  <img src="./images/odin-sign-up-form.png" alt="Image of the Sign-up form page">
+                  <p><a href="https://cryosonic.github.io/odin-form/" target="_blank" rel="noopener noreferrer">Visit the project</a></p>
+                  <p><a href="https://github.com/Cryosonic/odin-form" target="_blank" rel="noopener noreferrer">Visit the GitHub repo</a></p>
+                </div>
+                <div class="like-and-share">
+                  <img src="./images/icons/like.svg">
+                  <img src="./images/icons/follow.svg">
+                  <img src="./images/icons/share.svg">
+                </div>
               </div>
             </div>
+
             <h2>Advanced Projects</h2>
             <div class="project-category">
-              <div class="project">
-                <span class="title">Ultimate Project</span>
-                <div class="project-description">Utilising all the advance knowledge and technology that I have learnt in the past, present and future. You won't regret it!</div>
-                <img src="./images/_blank.png" alt="">
-                <p><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noopener noreferrer">Visit the project</a></p>
-                <p><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noopener noreferrer">Visit the GitHub repo</a></p>
+              <div class="project-wrapper">
+                <div class="project">
+                  <span class="title">No advance projects yet</span>
+                  <div class="project-description">A project will be placed here when I have studied advanced topics</div>
+                  <img src="./images/_blank.png" alt="">
+                  <p><a href="" target="_blank">Visit the project</a></p>
+                  <p><a href="" target="_blank">Visit the GitHub repo</a></p>
+                </div>
+                <div class="like-and-share">
+                  <img src="./images/icons/like.svg">
+                  <img src="./images/icons/follow.svg">
+                  <img src="./images/icons/share.svg">
+                </div>
               </div>
             </div>
           </div>
-          <div class="community-container">
-            <h2>Community</h2>
-            <div class="social-container">
-              <div class="community"></div>
+
+          <div class="updates-container">
+
+            <h2>Announcements</h2>
+            <div class="announcements-container">
+              <div class="announcement">
+                <p class="announcement-title">Site Mainenance</p>
+                <p>This site is never going down</p>
+              </div>
+
+              <div class="announcement">
+                <p class="announcement-title">New Projects Underway</p>
+                <p>While I'm still studying, there will be updates along the way... hopefully</p>
+              </div>
+
+              <div class="announcement">
+                <p class="announcement-title">New Privacy Policy</p>
+                <p>Only joking, I don't know anything about cookies yet, you can visit this site without worry.</p>
+              </div>
+            </div>
+          
+            <h2>Trending</h2>
+            <div class="trending-container">
+              <div class="trend">
+                <img src="./images/profile1.png" alt="">
+                <p class="account">@jelly</p>
+                <p class="trending-project">Admin Dashboard Project</p>
+              </div>
+
+              <div class="trend">
+                <img src="./images/profile2.png" alt="">
+                <p class="account">@tegan</p>
+                <p class="trending-project">World Peace Project</p>
+              </div>
+
+              <div class="trend">
+                <img src="./images/profile3.png" alt="">
+                <p class="account">@kendall</p>
+                <p class="trending-project">Life Changing App</p>
+              </div>
+
+              <div class="trend">
+                <img src="./images/profile4.png" alt="">
+                <p class="account">@morgan</p>
+                <p class="trending-project">Super cool project</p>
+              </div>
             </div>
           </div>
+
         </article>
 
         <footer>My submission for The Odin Project Intermediate HTML and CSS exercise. Please see my <a href="https://github.com/Cryosonic" target="_blank">github</a> page for more details.</footer>
